@@ -1,0 +1,2 @@
+graph,version,sha256,quantile,threshold,animals,empties,animals_kept,empties_kept,median_ms,p99_ms,runtime,host
+baseline_cnn__resize_32__seed0_int8.onnx,4,dd25c3edd7d5869822d4652c7f2b5de6db25bdfd66b1ede47cb64142a4d9d73a,0.96,0.550672709941864,933,1840,854,98,0.069598,0.14027226999999998,1.32.0,x86_64

@@ -1,0 +1,190 @@
+{
+  "config": {
+    "res": 64,
+    "epochs": 15,
+    "seeds_official": [
+      0,
+      1,
+      2
+    ],
+    "partitions_by_site": 3,
+    "kept": 0.05,
+    "kept_safe": 0.04
+  },
+  "recettes": {
+    "R_OFF": {
+      "aug": 0,
+      "bal": 0.0,
+      "dann": 0.0
+    },
+    "R_SITE_name": "E1_aug2",
+    "R_SITE": {
+      "aug": 2,
+      "bal": 0.0,
+      "dann": 0.0
+    }
+  },
+  "deployed": {
+    "PASS": "PASS_tiny_h64_E0_base",
+    "FAIL": "FAIL_S_c_E0_base"
+  },
+  "tous_les_modeles": {
+    "PASS_tiny_h64_E0_base": {
+      "arch": "tiny_h64",
+      "recette": "E0_base",
+      "seed": 1,
+      "official_test_chit_fp32": 0.9292604501607717,
+      "official_test_chit_int8": 0.932475884244373,
+      "official_ci95": [
+        0.8969202886763398,
+        0.9595924412665986
+      ],
+      "int8_deployable_4": {
+        "recall": 0.9131832797427653,
+        "vides_gardes": 0.03967391304347826
+      },
+      "by_site_test_chit": 0.13537835557627007,
+      "by_site_test_chit_std": 0.13748711341261324,
+      "flash_B": 26312,
+      "flash_pct": 40.14892578125,
+      "sram_B": 20480,
+      "macs": 1199232,
+      "latency_ms": 23.984640000000002,
+      "energy_uJ": 4.673505860000001,
+      "rentre_dans_le_budget": true
+    },
+    "PASS_tiny_h64_E1_aug2": {
+      "arch": "tiny_h64",
+      "recette": "E1_aug2",
+      "seed": 2,
+      "official_test_chit_fp32": 0.8628081457663451,
+      "official_test_chit_int8": 0.8628081457663451,
+      "official_ci95": [
+        0.8207122263765917,
+        0.8997508387275465
+      ],
+      "int8_deployable_4": {
+        "recall": 0.827438370846731,
+        "vides_gardes": 0.03369565217391304
+      },
+      "by_site_test_chit": 0.22267187132284286,
+      "by_site_test_chit_std": 0.1418284778385554,
+      "flash_B": 26312,
+      "flash_pct": 40.14892578125,
+      "sram_B": 20480,
+      "macs": 1199232,
+      "latency_ms": 23.984640000000002,
+      "energy_uJ": 4.673505860000001,
+      "rentre_dans_le_budget": true
+    },
+    "FAIL_S_c_E0_base": {
+      "arch": "S_c",
+      "recette": "E0_base",
+      "seed": 2,
+      "official_test_chit_fp32": 0.9346195069667739,
+      "official_test_chit_int8": 0.9367631296891747,
+      "official_ci95": [
+        0.8988921643210346,
+        0.9607680351738572
+      ],
+      "int8_deployable_4": {
+        "recall": 0.9206859592711683,
+        "vides_gardes": 0.043478260869565216
+      },
+      "by_site_test_chit": 0.10815546478617004,
+      "by_site_test_chit_std": 0.09201549620572066,
+      "flash_B": 58706.0,
+      "flash_pct": 89.5782470703125,
+      "sram_B": 36864,
+      "macs": 2934912,
+      "latency_ms": 58.69824,
+      "energy_uJ": 10.399392259999999,
+      "rentre_dans_le_budget": true,
+      "compression": {
+        "variante": "uniforme 7 bits",
+        "bits_par_couche": {
+          "stem.0": 7,
+          "features.0.block.0.0": 7,
+          "features.0.block.1": 7,
+          "features.1.block.0.0": 7,
+          "features.1.block.1.0": 7,
+          "features.1.block.2": 7,
+          "features.2.block.0.0": 7,
+          "features.2.block.1.0": 7,
+          "features.2.block.2": 7,
+          "features.3.block.0.0": 7,
+          "features.3.block.1.0": 7,
+          "features.3.block.2": 7,
+          "features.4.block.0.0": 7,
+          "features.4.block.1.0": 7,
+          "features.4.block.2": 7,
+          "features.5.block.0.0": 7,
+          "features.5.block.1.0": 7,
+          "features.5.block.2": 7,
+          "features.6.block.0.0": 7,
+          "features.6.block.1.0": 7,
+          "features.6.block.2": 7,
+          "head.0": 7,
+          "classifier": 7
+        },
+        "flash_avant_B": 66200,
+        "official_test_chit_fp32_apres_compression": 0.9356913183279743
+      }
+    },
+    "FAIL_S_c_E1_aug2": {
+      "arch": "S_c",
+      "recette": "E1_aug2",
+      "seed": 2,
+      "official_test_chit_fp32": 0.9003215434083601,
+      "official_test_chit_int8": 0.9013933547695605,
+      "official_ci95": [
+        0.8509884351947805,
+        0.9358908888664172
+      ],
+      "int8_deployable_4": {
+        "recall": 0.8563772775991425,
+        "vides_gardes": 0.034782608695652174
+      },
+      "by_site_test_chit": 0.23936200821231876,
+      "by_site_test_chit_std": 0.06173951992310926,
+      "flash_B": 61880.0,
+      "flash_pct": 94.42138671875,
+      "sram_B": 36864,
+      "macs": 2934912,
+      "latency_ms": 58.69824,
+      "energy_uJ": 10.907232259999999,
+      "rentre_dans_le_budget": true,
+      "compression": {
+        "variante": "mixte (glouton)",
+        "bits_par_couche": {
+          "stem.0": 8,
+          "features.0.block.0.0": 8,
+          "features.0.block.1": 8,
+          "features.1.block.0.0": 5,
+          "features.1.block.1.0": 8,
+          "features.1.block.2": 4,
+          "features.2.block.0.0": 5,
+          "features.2.block.1.0": 8,
+          "features.2.block.2": 8,
+          "features.3.block.0.0": 4,
+          "features.3.block.1.0": 8,
+          "features.3.block.2": 8,
+          "features.4.block.0.0": 8,
+          "features.4.block.1.0": 8,
+          "features.4.block.2": 5,
+          "features.5.block.0.0": 8,
+          "features.5.block.1.0": 8,
+          "features.5.block.2": 8,
+          "features.6.block.0.0": 8,
+          "features.6.block.1.0": 8,
+          "features.6.block.2": 8,
+          "head.0": 8,
+          "classifier": 8
+        },
+        "flash_avant_B": 66200,
+        "official_test_chit_fp32_apres_compression": 0.8981779206859593
+      }
+    }
+  },
+  "minutes": 10.6
+}

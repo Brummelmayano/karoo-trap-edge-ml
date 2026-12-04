@@ -1,0 +1,4 @@
+Design,Checkpoint,Animals kept / 933,Empties kept / 1840,Weight payload (B),Peak activations (B),MCU estimate (ms),Animal recall (%),Empty kept (%)
+Standard CNN,v4 gray 32 · PTQ s0,854.0,98.0,15202.0,3072.0,4.05632,91.53269024651661,5.326086956521739
+Slim MobileNetV2,gray 64 · E0/s2 · W7/A8 QAT,871.0,87.0,58706.0,36864.0,58.69824,93.35476956055734,4.728260869565218
+Wide depthwise CNN,v4 RGB 32 · PTQ s2,844.0,77.0,8082.0,5120.0,4.82752,90.46087888531619,4.184782608695652

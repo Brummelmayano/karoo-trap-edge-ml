@@ -1,0 +1,4 @@
+Design,Checkpoint,MCU estimate (ms),CPU median (ms),CPU p99 (ms),Host
+Standard CNN,v4 gray 32 · PTQ s0,4.05632,0.069598,0.1402722699999999,Colab CPU · Python ORT
+Slim MobileNetV2,gray 64 · E0/s2 · W7/A8 QAT,58.69824,0.117868,0.17944879999999994,x86-64 · ORT C API
+Wide depthwise CNN,v4 RGB 32 · PTQ s2,4.82752,0.0466405,0.08962194999999996,x86-64 · ORT C API

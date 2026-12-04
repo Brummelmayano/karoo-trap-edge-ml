@@ -1,0 +1,4 @@
+Design,Threshold,Animals kept / 933,Empties kept / 1840,Fixed recall (%),Fixed empties (%),Course recall (%)
+Standard CNN · gray 64→32 · s2,0.61854,852,92,91.31832797427653,5.0,91.31832797427653
+Tiny MobileNetV2 · gray 64 · E1/s0,0.53627,837,87,89.71061093247589,4.728260869565211,89.81779206859592
+Wide depthwise · RGB 32 · s2,0.67955,844,77,90.46087888531619,4.1847826086956506,91.63987138263664
