@@ -2,7 +2,7 @@
 
 A small field camera has to decide which photos to save. We compared four CNN designs on Snapshot Karoo to see how many animal images we could keep while saving at most 5% of empty images. Our target allowed 64 KiB of flash, 64 KiB of SRAM and 100 ms per image.
 
-**Start with the [four-page report](report/Final_Report.pdf), then open the [final notebook with saved outputs](Final_Evaluation.ipynb).** The [team presentation](https://liantsoarandria0803.github.io/CameraTrapproject/) gives the short version. The report and notebook can be read without running code or signing in to Drive.
+**Start with the [final notebook with saved outputs](Final_Evaluation.ipynb).** The [team presentation](https://liantsoarandria0803.github.io/CameraTrapproject/) gives the short version. The report and notebook can be read without running code or signing in to Drive.
 
 ## What would we test on the board?
 
